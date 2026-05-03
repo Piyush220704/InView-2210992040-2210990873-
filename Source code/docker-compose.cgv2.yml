@@ -1,0 +1,6 @@
+# Overlay for cgroup v2 hosts (e.g. Docker Desktop). Merge: -f docker-compose.yml -f docker-compose.cgv2.yml
+services:
+  server:
+    image: mrkushalsm/judge0:cgv2
+  workers:
+    image: mrkushalsm/judge0:cgv2

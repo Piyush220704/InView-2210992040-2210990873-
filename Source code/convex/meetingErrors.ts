@@ -1,0 +1,1 @@
+export const MEETING_ENDED_ERROR_CODE = "MEETING_ENDED";
